@@ -1,0 +1,33 @@
+{
+ "n": 3301,
+ "name": "Sequences Pattern Finder",
+ "function": "spots the pattern in arithmetic sequence from three values and predicts a later term",
+ "palette": "#38bdf8",
+ "layout": "ledger",
+ "port": 33010,
+ "defaults": [
+  3.0,
+  4.0,
+  6.0,
+  12.0
+ ],
+ "result": [
+  69.0,
+  1.0,
+  1.0,
+  1.5
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 96 H44 V72 H70 V48 H106\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"9\"/></svg>"
+}
